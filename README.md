@@ -7,7 +7,7 @@
 </picture>
 </div>
 
-- 💼 Website Maintenance Developer at <a href="https://github.com/Braelum">Braelum Ltd.</a>
+<!-- - 💼 Website Maintenance Developer at <a href="https://github.com/Braelum">Braelum Ltd.</a>-->
 
 - 🌍 I'm from Greece 🇬🇷
 
@@ -16,7 +16,7 @@
   
 <!-- - 🔭 I’m currently working on [my A-Level project](https://github.com/KostasPapd/Computing_Project)-->
 
-<!-- - - 🌱 I’m currently learning **C++** -->
+- 🌱 I’m currently learning **C#**
 
 <!-- https://github.com/Braelum -->
 
