@@ -50,6 +50,7 @@
   <a href="https://processing.org" target="_blank" rel="norefferer"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Processing_2021_logo.svg/960px-Processing_2021_logo.svg.png" alt="Processing" width="33" height="33"/></a>
   <a href="https://www.phpmyadmin.net/" target="_blank" rel="norefferer"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/PhpMyAdmin_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="phpMyAdmin" width="55" height="33"/></a>
   <a href="https://www.apachefriends.org/" target="_blank" rel="norefferer"><img src="https://thumb.wikimedia.org/wikipedia/en/thumb/7/78/XAMPP_logo.svg/1280px-XAMPP_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" alt="XAMPP" width="33" height="33"/></a>
+  <a href="https://www.netacad.com/cisco-packet-tracer" target="_blank" rel="norefferer"><img src="https://img.utdstc.com/icon/3c9/4ad/3c94adae7a0cb3ecc5d94d0bc68cc1e3100754ec58d905936c2f0c2742843c98:600" alt="Cisco Packet Tracer" width="33" height="33"/></a>
 </p>
 
 <!-- <h3 align="left">My GitHub Stats:</h3>
